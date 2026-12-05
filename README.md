@@ -4,15 +4,15 @@
 
 Practical, affordable software for everyday professional tasks.
 
-[Explore our storefront](https://microtoolslab-delivery.herve-theven.workers.dev/store) · [Français](https://microtoolslab-delivery.herve-theven.workers.dev/store?lang=fr)
+[Explore our storefront](https://microtoolslab-delivery.microtoolslab.workers.dev/store) · [Français](https://microtoolslab-delivery.microtoolslab.workers.dev/store?lang=fr)
 
 ## Bug Report Generator V1
 
 Create structured, illustrated bug reports without switching between multiple tools.
 
-![Bug Report Generator interface](https://microtoolslab-delivery.herve-theven.workers.dev/media/bug-report-generator.png)
+![Bug Report Generator interface](https://microtoolslab-delivery.microtoolslab.workers.dev/media/bug-report-generator.png)
 
-[Watch the product demo](https://microtoolslab-delivery.herve-theven.workers.dev/media/demo.webm)
+[Watch the product demo](https://microtoolslab-delivery.microtoolslab.workers.dev/media/demo.webm)
 
 ### Built for QA testers, developers and support teams
 
@@ -33,7 +33,7 @@ One-time purchase. Planned launch offer: first 30 days after commercial launch.
 
 **Pre-launch:** checkout is currently in test mode. Real purchases are not yet available.
 
-[View product details](https://microtoolslab-delivery.herve-theven.workers.dev/store)
+[View product details](https://microtoolslab-delivery.microtoolslab.workers.dev/store)
 
 ## Feedback and support
 
