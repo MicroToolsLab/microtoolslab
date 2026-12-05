@@ -10,16 +10,16 @@ Practical, affordable software for everyday professional tasks.
 
 Create structured, illustrated bug reports without switching between multiple tools.
 
-**Current preview — final V1 visuals pending.**
+**V1 interface preview**
 
-![Bug Report Generator interface](https://microtoolslab-delivery.microtoolslab.workers.dev/media/bug-report-generator.png)
+![Bug Report Generator interface](https://microtoolslab-delivery.microtoolslab.workers.dev/media/bug-report-generator.png?v=20261205)
 
-[Watch the product demo](https://microtoolslab-delivery.microtoolslab.workers.dev/media/demo.webm)
+[Watch the product demo](https://microtoolslab-delivery.microtoolslab.workers.dev/media/demo.webm?v=20261205)
 
 ### Built for QA testers, developers and support teams
 
 - Structured reproduction steps, expected and actual results.
-- Screenshot annotations, numbered markers and visual redaction.
+- Editable arrows, rectangles and numbered markers, with opaque redaction flattened into attached screenshots.
 - Local report history and reusable templates.
 - HTML, Markdown, JSON and ZIP exports, plus browser-based PDF printing.
 - English and French interface.
