@@ -10,6 +10,8 @@ Practical, affordable software for everyday professional tasks.
 
 Create structured, illustrated bug reports without switching between multiple tools.
 
+**Current preview — final V1 visuals pending.**
+
 ![Bug Report Generator interface](https://microtoolslab-delivery.microtoolslab.workers.dev/media/bug-report-generator.png)
 
 [Watch the product demo](https://microtoolslab-delivery.microtoolslab.workers.dev/media/demo.webm)
@@ -34,6 +36,18 @@ One-time purchase. Planned launch offer: first 30 days after commercial launch.
 **Pre-launch:** checkout is currently in test mode. Real purchases are not yet available.
 
 [View product details](https://microtoolslab-delivery.microtoolslab.workers.dev/store)
+
+## Français
+
+**Des outils simples, moins de tâches répétitives, des prix accessibles.**
+
+Bug Report Generator V1 permet de créer des rapports de bugs structurés et illustrés, avec captures annotées, historique local et exports HTML, Markdown, JSON, ZIP et impression PDF.
+
+Interface français/anglais, fonctionnement local hors ligne, achat unique sans abonnement.
+
+Prix prévu : **0,99 € pendant les 30 premiers jours**, puis 1,99 €. Les paiements restent en mode test jusqu'au lancement officiel.
+
+[Découvrir le produit](https://microtoolslab-delivery.microtoolslab.workers.dev/store?lang=fr)
 
 ## Feedback and support
 
