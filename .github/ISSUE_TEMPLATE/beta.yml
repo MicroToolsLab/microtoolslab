@@ -1,0 +1,21 @@
+name: Private beta request
+description: Request a free invitation to test Bug Report Generator V1
+title: "Beta request: "
+body:
+  - type: textarea
+    attributes:
+      label: Testing workflow
+      description: What kind of software do you test? Do not include personal or confidential information.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: What would you like to evaluate?
+    validations:
+      required: true
+  - type: checkboxes
+    attributes:
+      label: Beta participation
+      options:
+        - label: I understand that invitations are limited and will not post access codes publicly.
+          required: true
