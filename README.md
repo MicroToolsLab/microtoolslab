@@ -49,6 +49,16 @@ Prix prévu : **0,99 € pendant les 30 premiers jours**, puis 1,99 €. Les pai
 
 [Découvrir le produit](https://microtoolslab-delivery.microtoolslab.workers.dev/store?lang=fr)
 
+## Free QA resources
+
+- [How to write a good bug report](https://microtoolslab-delivery.microtoolslab.workers.dev/guides/write-a-bug-report)
+- [Free bug report template](https://microtoolslab-delivery.microtoolslab.workers.dev/guides/bug-report-template)
+- [Offline bug report generator](https://microtoolslab-delivery.microtoolslab.workers.dev/guides/offline-bug-report-generator)
+
+## Private beta
+
+We are inviting a small group of QA testers and developers to try V1 for free. To request an invitation, [open an issue](https://github.com/MicroToolsLab/microtoolslab/issues/new?title=Private%20beta%20request) describing your testing workflow. Do not include personal or confidential information. Invitations are limited and subject to availability. Existing invitees can redeem their individual code on the [beta page](https://microtoolslab-delivery.microtoolslab.workers.dev/beta). Never post invitation codes publicly.
+
 ## Feedback and support
 
 Use this repository's Issues tab to suggest improvements or report problems. Please remove confidential information, credentials and personal data before posting screenshots or logs.
