@@ -74,6 +74,21 @@ This checklist works with GitHub Issues, Jira and other issue trackers. You can 
 - [Free bug report template](https://microtoolslab-delivery.microtoolslab.workers.dev/guides/bug-report-template)
 - [Offline bug report generator](https://microtoolslab-delivery.microtoolslab.workers.dev/guides/offline-bug-report-generator)
 
+## Free beta — help shape Bug Report Generator
+
+Try V1 for free during our market validation phase. No payment or credit card is required. Commercial sales are not open yet.
+
+[Request free beta access](https://github.com/MicroToolsLab/microtoolslab/issues/new?template=beta.yml)
+
+After trying the tool, we would love to know:
+
+1. How often do you write bug reports?
+2. Did the tool save you time?
+3. What is the most important missing feature?
+4. Would you pay €0.99 or €1.99 once for this tool? Neither answer is a purchase commitment.
+
+**Bêta gratuite :** testez le logiciel sans paiement ni carte bancaire. Vos retours nous aideront à décider si un lancement commercial est pertinent.
+
 ## Private beta
 
 We are inviting a small group of QA testers and developers to try V1 for free. To request an invitation, [open an issue](https://github.com/MicroToolsLab/microtoolslab/issues/new?template=beta.yml) describing your testing workflow. Do not include personal or confidential information. Invitations are limited and subject to availability. Existing invitees can redeem their individual code on the [beta page](https://microtoolslab-delivery.microtoolslab.workers.dev/beta). Never post invitation codes publicly.
