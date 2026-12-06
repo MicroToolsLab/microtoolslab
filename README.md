@@ -1,4 +1,4 @@
-# MicroToolsLab
+# MicroToolsLab — Offline Bug Report Generator & Free QA Templates
 
 **Small tools. Less busywork. Fair prices.**
 
@@ -6,7 +6,7 @@ Practical, affordable software for everyday professional tasks.
 
 [Explore our storefront](https://microtoolslab-delivery.microtoolslab.workers.dev/store) · [Français](https://microtoolslab-delivery.microtoolslab.workers.dev/store?lang=fr)
 
-## Bug Report Generator V1
+## Bug Report Generator V1 — free beta for QA testers
 
 Create structured, illustrated bug reports without switching between multiple tools.
 
@@ -50,6 +50,8 @@ Prix prévu : **0,99 € pendant les 30 premiers jours**, puis 1,99 €. Les pai
 [Découvrir le produit](https://microtoolslab-delivery.microtoolslab.workers.dev/store?lang=fr)
 
 ## Free QA resources
+
+Looking for a manual testing bug report template, defect report example, or screenshot annotation workflow? These resources work independently of our commercial software.
 
 - [Practical bug report examples for manual QA](guides/bug-report-examples.md)
 
