@@ -51,6 +51,19 @@ Prix prévu : **0,99 € pendant les 30 premiers jours**, puis 1,99 €. Les pai
 
 ## Free QA resources
 
+### Bug report checklist
+
+Before submitting a software defect, check that your report includes:
+
+- A short title describing the observed failure.
+- Environment, application version and relevant prerequisites.
+- Numbered steps to reproduce the issue.
+- Expected and actual results, with reproducibility information.
+- Screenshots or logs with confidential information removed.
+
+This checklist works with GitHub Issues, Jira and other issue trackers. You can use the free Markdown template below without buying the application.
+
+
 [Download or copy the reusable Markdown bug report template](templates/bug-report.md) — free for personal and commercial use.
 
 - [How to write a good bug report](https://microtoolslab-delivery.microtoolslab.workers.dev/guides/write-a-bug-report)
