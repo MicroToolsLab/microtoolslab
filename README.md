@@ -51,6 +51,8 @@ Prix prévu : **0,99 € pendant les 30 premiers jours**, puis 1,99 €. Les pai
 
 ## Free QA resources
 
+- [Practical bug report examples for manual QA](guides/bug-report-examples.md)
+
 - [Free bug report checklist (Markdown)](templates/bug-report-checklist.md)
 - [Modèle de rapport de bug gratuit en français](templates/rapport-de-bug.md)
 
