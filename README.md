@@ -51,6 +51,10 @@ Prix prévu : **0,99 € pendant les 30 premiers jours**, puis 1,99 €. Les pai
 
 ## Free QA resources
 
+- [Free bug report checklist (Markdown)](templates/bug-report-checklist.md)
+- [Modèle de rapport de bug gratuit en français](templates/rapport-de-bug.md)
+
+
 ### Bug report checklist
 
 Before submitting a software defect, check that your report includes:
