@@ -106,3 +106,8 @@ Use this repository's Issues tab to suggest improvements or report problems. Ple
 This is the public product catalogue, not an open-source software distribution. Commercial application source code and downloadable packages are not hosted here.
 
 Copyright 2026 MicroToolsLab. All rights reserved, subject to applicable law.
+
+
+### Free bug report spreadsheet template
+
+[Download the CSV template](templates/bug-report-template.csv) for Excel, Google Sheets or LibreOffice. Track defects, reproduction steps, severity and evidence without installing software. For offline screenshot annotation and individual reports, try the [free Bug Report Generator beta](https://microtoolslab-delivery.microtoolslab.workers.dev/store).
