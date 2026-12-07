@@ -37,7 +37,9 @@ One-time purchase. Planned launch offer: first 30 days after commercial launch.
 
 **Pre-launch:** checkout is currently in test mode. Real purchases are not yet available.
 
-[View product details](https://microtoolslab-delivery.microtoolslab.workers.dev/store)
+[Request free beta access](https://github.com/MicroToolsLab/microtoolslab/issues/new?template=beta.yml) · [View product details](https://microtoolslab-delivery.microtoolslab.workers.dev/store)
+
+No payment or credit card required. Access is by individual invitation.
 
 ## Français
 
@@ -95,9 +97,7 @@ After trying the tool, we would love to know:
 
 **Bêta gratuite :** testez le logiciel sans paiement ni carte bancaire. Vos retours nous aideront à décider si un lancement commercial est pertinent.
 
-## Private beta
-
-We are inviting a small group of QA testers and developers to try V1 for free. To request an invitation, [open an issue](https://github.com/MicroToolsLab/microtoolslab/issues/new?template=beta.yml) describing your testing workflow. Do not include personal or confidential information. Invitations are limited and subject to availability. Existing invitees can redeem their individual code on the [beta page](https://microtoolslab-delivery.microtoolslab.workers.dev/beta). Never post invitation codes publicly.
+Existing invitees can redeem their individual code on the [beta page](https://microtoolslab-delivery.microtoolslab.workers.dev/beta). Never post invitation codes or confidential information publicly.
 
 ## Feedback and support
 
