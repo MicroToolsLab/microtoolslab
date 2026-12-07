@@ -6,6 +6,8 @@ Practical, affordable software for everyday professional tasks.
 
 [Explore our storefront](https://microtoolslab-delivery.microtoolslab.workers.dev/store) · [Français](https://microtoolslab-delivery.microtoolslab.workers.dev/store?lang=fr)
 
+[Discover our Product Hunt launch](https://www.producthunt.com/products/bug-report-generator) — feedback from QA testers and developers is welcome.
+
 ## Bug Report Generator V1 — free beta for QA testers
 
 Create structured, illustrated bug reports without switching between multiple tools.
