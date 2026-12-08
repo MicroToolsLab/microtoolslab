@@ -1,18 +1,40 @@
-name: Private beta request
-description: Request a free invitation to test Bug Report Generator V1
+name: Free beta access / Accès bêta gratuit
+description: Request an invitation to test Bug Report Generator V1 (English or French)
 title: "Beta request: "
 body:
-  - type: textarea
+  - type: markdown
     attributes:
-      label: Testing workflow
-      description: What kind of software do you test? Do not include personal or confidential information.
+      value: |
+        No payment or credit card required. You can reply in English or French.
+        This issue is public. Do not include personal data, credentials, screenshots or invitation codes.
+        Aucun paiement requis. Vous pouvez répondre en français. Cette demande est publique.
+  - type: dropdown
+    attributes:
+      label: Testing role / Profil
+      options:
+        - QA / Software tester
+        - Developer
+        - Support / Product
+        - Other
     validations:
       required: true
   - type: textarea
     attributes:
-      label: What would you like to evaluate?
+      label: What would you like to evaluate? / Que souhaitez-vous tester ?
+      description: Optional — a short sentence is enough.
     validations:
-      required: true
+      required: false
+  - type: dropdown
+    attributes:
+      label: How did you find us? / Comment nous avez-vous trouvés ?
+      options:
+        - Product Hunt
+        - GitHub
+        - Search engine
+        - Directory or community
+        - Other
+    validations:
+      required: false
   - type: checkboxes
     attributes:
       label: Beta participation
