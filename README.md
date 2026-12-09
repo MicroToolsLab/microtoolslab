@@ -55,6 +55,8 @@ Prix prévu : **0,99 € pendant les 30 premiers jours**, puis 1,99 €. Les pai
 
 ## Free QA resources
 
+- [Free online Bug Report Builder](https://microtoolslab-delivery.microtoolslab.workers.dev/tools/bug-report-builder) — create and export a structured Markdown defect report in your browser, without an account. [Version française](https://microtoolslab-delivery.microtoolslab.workers.dev/tools/bug-report-builder?lang=fr).
+
 Looking for a manual testing bug report template, defect report example, or screenshot annotation workflow? These resources work independently of our commercial software.
 
 - [Practical bug report examples for manual QA](guides/bug-report-examples.md)
