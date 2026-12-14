@@ -51,7 +51,9 @@ Interface français/anglais, fonctionnement local hors ligne, achat unique sans 
 
 Prix prévu : **0,99 € pendant les 30 premiers jours**, puis 1,99 €. Les paiements restent en mode test jusqu'au lancement officiel.
 
-[Découvrir le produit](https://microtoolslab-delivery.microtoolslab.workers.dev/store?lang=fr)
+[Découvrir le produit](https://microtoolslab-delivery.microtoolslab.workers.dev/store?lang=fr) · [Demander un accès gratuit à la bêta](https://github.com/MicroToolsLab/microtoolslab/issues/new?template=beta.yml)
+
+Aucun paiement ni carte bancaire requis. Les invitations sont individuelles.
 
 ## Free QA resources
 
