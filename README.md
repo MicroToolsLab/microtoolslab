@@ -117,4 +117,4 @@ Copyright 2026 MicroToolsLab. All rights reserved, subject to applicable law.
 
 ### Free bug report spreadsheet template
 
-[Download the CSV template](templates/bug-report-template.csv) for Excel, Google Sheets or LibreOffice. Track defects, reproduction steps, severity and evidence without installing software. For offline screenshot annotation and individual reports, try the [free Bug Report Generator beta](https://github.com/MicroToolsLab/microtoolslab/issues/new?template=beta.yml).
+[Download the CSV template](https://raw.githubusercontent.com/MicroToolsLab/microtoolslab/main/templates/bug-report-template.csv) · [Preview on GitHub](templates/bug-report-template.csv) for Excel, Google Sheets or LibreOffice. Track defects, reproduction steps, severity and evidence without installing software. For offline screenshot annotation and individual reports, try the [free Bug Report Generator beta](https://github.com/MicroToolsLab/microtoolslab/issues/new?template=beta.yml).
